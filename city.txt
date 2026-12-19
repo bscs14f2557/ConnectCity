@@ -1,0 +1,41 @@
+15 25
+City_Hospital H
+Sector_A N
+Sector_B N
+Sector_C N
+Sector_D N
+Sector_E N
+Sector_F N
+Central_Market N
+West_Market N
+University N
+Airport N
+City_Park N
+Shopping_Mall N
+General_Hospital H
+Fire_Station N
+City_Hospital Sector_A 2.0
+Sector_A Sector_B 2.5
+Sector_B Sector_C 1.8
+Sector_C Sector_D 3.0
+Sector_D Sector_E 2.2
+Sector_E Sector_F 1.5
+Sector_F General_Hospital 2.7
+City_Hospital University 4.0
+University Central_Market 2.0
+Central_Market Sector_B 1.2
+University Airport 5.0
+Airport Sector_F 3.5
+Central_Market West_Market 2.5
+West_Market Sector_D 2.0
+West_Market Shopping_Mall 1.5
+Shopping_Mall Sector_E 2.8
+City_Park Sector_A 3.0
+City_Park University 2.2
+City_Park Fire_Station 1.0
+Fire_Station Sector_C 2.0
+Fire_Station Central_Market 3.0
+General_Hospital Sector_E 2.5
+General_Hospital Shopping_Mall 3.2
+Airport Shopping_Mall 4.0
+City_Park West_Market 3.4
